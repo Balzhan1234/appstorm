@@ -1,0 +1,33 @@
+﻿export const lightTheme = {
+  background: "#F4F2FC",
+  surface: "#FFFFFF",
+  primary: "#7C3AED",
+  secondary: "#A78BFA",
+  text: "#17112B",
+  muted: "#88819E",
+  border: "#E7E0F5",
+  danger: "#F43F5E",
+  success: "#10B981",
+  accent: "#EC4899",
+  glass: "#FFFFFF90",
+  glow: "#7C3AED35",
+  gradientStart: "#A855F7",
+  gradientEnd: "#4338CA",
+};
+
+export const darkTheme = {
+  background: "#090614",
+  surface: "#171126",
+  primary: "#A78BFA",
+  secondary: "#C4B5FD",
+  text: "#FFFFFF",
+  muted: "#A29AB8",
+  border: "#302442",
+  danger: "#FB7185",
+  success: "#34D399",
+  accent: "#F472B6",
+  glass: "#FFFFFF12",
+  glow: "#8B5CF650",
+  gradientStart: "#9333EA",
+  gradientEnd: "#312E81",
+};
